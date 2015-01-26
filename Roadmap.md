@@ -1,6 +1,6 @@
 ## v0.1
 
-* Initial, private release. Supports the most basic functionality.
+* Initial, private release. Covers the most basic functionality.
 
 ## v0.2
 
