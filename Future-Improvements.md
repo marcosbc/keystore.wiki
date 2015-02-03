@@ -1,8 +1,0 @@
-- Create a more complete and console-like client.
-- Allow setting more than one value at once.
-- Improve the data-sending between server and client (by reducing the number of necessary `read()` and `write()` operations). Try to remove the need for `ack` messages.
-- Allow the server to treat multiple requests at once (`fork()` for each new request).
-- Add support for collections: `collection.key`, `collection.subcollection.key`, etcetera.
-- Use configuration files to store settings for the server.
-- Allow to store data permanently (so that it persists even if you restart the server).
-- Add support for horizontal scaling.
