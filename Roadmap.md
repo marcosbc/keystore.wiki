@@ -34,7 +34,7 @@ Therefore, unpair versions will most probably take more time to be released.
 * [DONE] Create Wiki and entries for the Roadmap, Changelog, Future improvements and similar.
 * [WONTFIX*] Simplify the data-structures sent between server and client.
 
-*: The client and server will be communicating with a text-type protocol in the near future.
+_*: The client and server will be communicating with a text-type protocol in the near future._
 
 ## v0.4
 
@@ -67,4 +67,4 @@ Therefore, unpair versions will most probably take more time to be released.
 * Support horizontal scaling.*
 * Solve persistence problem (recover data after shutdown).*
 
-*: Not a priority.
+_*: Not a priority._
