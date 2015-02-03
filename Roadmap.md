@@ -1,39 +1,70 @@
-## v0.1
+## Initial notes
 
-* Initial, private release. Covers the most basic functionality.
+### Versions
 
-## v0.2
+Until v1.0:
+- Each unpair version will include major, important changes.
+- Each pair version will include minor, not too important changes but focus on fixes and stability.
 
-* Public release.
-* License updates.
-* README updates.
-* Small improvements.
+Therefore, unpair versions will most probably take more time to be released.
 
-## v0.3
+### Roadmap legend
 
-* Create Roadmap.
-* Create Changelog.
-* Remove maximum number of readers limit.
-* Reduce the number of requests and responses between server and client.
-* Code cleanup, remove unneccesary comments.
-* Separate client and server files, rename some of them.
-* Improve the dealing with simultaneos requests.
-* Simplify the data-structures sent between server and client.
-* Improve server reaction to interruptions.
+- IP: In progress. The task-related work has started.
+- TBD: To be done. The task-related work has not started yet but will eventually.
+- WONTFIX: Will not be done. The task will not be done in the current version.
+- DONE: Done. Task is finished.
+
+## v0.1 [DONE]
+
+* [DONE] Initial, private release. Covers the most basic functionality.
+
+## v0.2 [DONE]
+
+* [DONE] Public release.
+* [DONE] License updates.
+* [DONE] README updates.
+* [DONE] Small improvements.
+
+## v0.3 [IP]
+
+* [DONE] Reduce the number of requests and responses between server and client.
+* [DONE] Code cleanup, remove unneccesary comments.
+* [IP] Remove maximum number of readers limit (in our `sem_rw` semaphore).
+* [DONE] Create Wiki and entries for the Roadmap, Changelog, Future improvements and similar.
+* [WONTFIX*] Simplify the data-structures sent between server and client.
+
+*: The client and server will be communicating with a text-type protocol in the near future.
 
 ## v0.4
 
-* Allow `set`-ting multiple values at once.
-* Find out a better way of printing debug information.
-* Configuration files for the server.
-* Add support for Internet sockets. Let the user choose.
-    * Support a `bind` or `listen` address.
-* Performance improvement.
+* Improve server reaction to interruptions.
+* Improve the dealing with simultaneos requests.
+* Ignore non-valid requests.
+* Improve current way of printing debug information.
+* Improve function and variable names.
+* Separate client and server files, improve file names.
+* Show client elapsed-time if debug is enabled on the client.
+* Remove non-essential files in the `src` directory.
 
-## v1.0
+## v0.5
+
+* Change client and server's communication protocol to a text-type protocol.
+* Vastly simplify the client and how the server deals with it (thanks to the previous point).
+* Create an elemental query language (it will not differ much from the way the user communicated with the client before) and support it.
+* Improve documentation for functions.
+* Support sending to the client.
+
+## Improvements to be done until v1.0
 
 * Create a new client command-line tool.
-* Create support for a query language.
+* Add support for Internet sockets. Let the user choose which to use.
+* Configuration files support. Include hard-coded default values.
+* Make the server as concurrent as possible, focusing on performance.
+* Improve the query language.
 * Add support for collections.
-* Support horizontal scaling.
-* Solve persistence problem (recover data after shutdown).
+* Support a basic type of authentication. Add support for permissions.
+* Support horizontal scaling.*
+* Solve persistence problem (recover data after shutdown).*
+
+*: Not a priority.
