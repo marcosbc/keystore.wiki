@@ -30,8 +30,9 @@ Therefore, unpair versions will most probably take more time to be released.
 
 * [DONE] Reduce the number of requests and responses between server and client.
 * [DONE] Code cleanup, remove unneccesary comments.
-* [IP] Remove maximum number of readers limit (in our `sem_rw` semaphore).
+* [DONE] Remove maximum number of readers limit (in our `sem_rw` semaphore).
 * [DONE] Create Wiki and entries for the Roadmap, Changelog, Future improvements and similar.
+* [DONE] Remove non-essential files in the `src` directory and non-essential programs (like `keystore_elapsed` and `keystore_clear_memory`).
 * [WONTFIX*] Simplify the data-structures sent between server and client.
 
 _*: The client and server will be communicating with a text-type protocol in the near future._
@@ -45,7 +46,6 @@ _*: The client and server will be communicating with a text-type protocol in the
 * Improve function and variable names.
 * Separate client and server files, improve file names.
 * Show client elapsed-time if debug is enabled on the client.
-* Remove non-essential files in the `src` directory.
 
 ## v0.5
 
