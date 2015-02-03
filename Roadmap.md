@@ -2,7 +2,7 @@
 
 ### Versions
 
-Until v1.0:
+Until _v1.0_:
 - Each unpair version will include major, important changes.
 - Each pair version will include minor, not too important changes but focus on fixes and stability.
 
@@ -10,10 +10,10 @@ Therefore, unpair versions will most probably take more time to be released.
 
 ### Roadmap legend
 
-- IP: In progress. The task-related work has started.
-- TBD: To be done. The task-related work has not started yet but will eventually.
-- WONTFIX: Will not be done. The task will not be done in the current version.
-- DONE: Done. Task is finished.
+- _IP_: In progress. The task-related work has started.
+- _TBD_: To be done. The task-related work has not started yet but will eventually.
+- _WONTFIX_: Will not be done. The task will not be done in the current version.
+- _DONE_: Done. Task is finished.
 
 ## v0.1 [DONE]
 
