@@ -26,12 +26,12 @@ Therefore, unpair versions will most probably take more time to be released.
 * [DONE] README updates.
 * [DONE] Small improvements.
 
-## v0.3 [IP]
+## v0.3 [DONE]
 
 * [DONE] Reduce the number of requests and responses between server and client.
 * [DONE] Code cleanup, remove unneccesary comments.
 * [DONE] Remove maximum number of readers limit (in our `sem_rw` semaphore).
-* [DONE] Create Wiki and entries for the Roadmap, Changelog, Future improvements and similar.
+* [DONE] Create Wiki and entries for the Roadmap, Changelog and similar.
 * [DONE] Remove non-essential files in the `src` directory and non-essential programs (like `keystore_elapsed` and `keystore_clear_memory`).
 * [WONTFIX*] Simplify the data-structures sent between server and client.
 
