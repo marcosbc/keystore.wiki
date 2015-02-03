@@ -54,6 +54,7 @@ _*: The client and server will be communicating with a text-type protocol in the
 * Create an elemental query language (it will not differ much from the way the user communicated with the client before) and support it.
 * Improve documentation for functions.
 * Support sending to the client.
+* Make the client and server two totally separate programs (without anything in common).
 
 ## Improvements to be done until v1.0
 
